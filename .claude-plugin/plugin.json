@@ -1,7 +1,7 @@
 {
   "name": "noddis-projects",
   "displayName": "Noddis Projects",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See what is still open in a personal Noddis project, turn a checklist into a new project, or add follow-up tasks to work already underway.",
   "author": {
     "name": "693 Labs",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://noddis.com/connect/assistants",
   "repository": "https://github.com/hercodeio/noddis-claude-plugin",
-  "icon": "./assets/noddis.png",
+  "icon": "./assets/project-folder.png",
   "documentationUrl": "https://noddis.com/connect/assistants",
   "supportUrl": "https://noddis.com/contact-us",
   "privacyPolicyUrl": "https://noddis.com/privacy-policy",

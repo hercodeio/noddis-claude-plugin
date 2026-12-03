@@ -14,6 +14,6 @@ Add the plugin in Claude. Under **Connectors**, select **Noddis** by **693 Labs*
 
 ## Data and permissions
 
-The plugin uses the Noddis connector over HTTPS. Read requests return personal project names and links, task text and completion state, counts, and plan availability. For a write, Claude sends the selected project or new project name and the checklist to Noddis. Saved tasks stay in the Noddis workspace. The bundle consists of workflow instructions, the connector configuration, and the Noddis icon. It runs no local scripts and has no separate data store or analytics endpoint.
+The plugin uses the Noddis connector over HTTPS. Read requests return personal project names and links, task text and completion state, counts, and plan availability. For a write, Claude sends the selected project or new project name and the checklist to Noddis. Saved tasks stay in the Noddis workspace. The bundle consists of workflow instructions, the connector configuration, and a project-folder icon. It runs no local scripts and has no separate data store or analytics endpoint.
 
 For help, email hello@noddis.com. [Privacy policy](https://noddis.com/privacy-policy) · [Terms of service](https://noddis.com/terms-of-service)
