@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noddis": {
+      "type": "http",
+      "url": "https://auth.noddis.com/functions/v1/mcp"
+    }
+  }
+}
